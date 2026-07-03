@@ -1,0 +1,9 @@
+# Executables
+*.exe
+
+# Object and resource files
+*.res
+*.o
+
+# IDE settings
+.vscode/
